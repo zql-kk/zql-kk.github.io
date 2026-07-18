@@ -240,6 +240,17 @@ li {
   content: "○";
 }
 
+.visitor-map {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  padding: 8px 0 14px;
+}
+
+.visitor-map script {
+  display: block;
+}
+
 .paper-title {
   font-weight: 600;
   color: #254f77;
@@ -293,5 +304,9 @@ li {
   .paper-thumb img {
     height: auto;
     max-height: 190px;
+  }
+
+  .visitor-map {
+    justify-content: flex-start;
   }
 }
