@@ -4,162 +4,147 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Qinglun Zhang's personal academic homepage." />
+    <link rel="icon" href="assets/qz.svg" />
     <title>Qinglun Zhang</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="stats.js" defer></script>
   </head>
-  <body>
+  <body id="home">
     <svg class="icon-defs" aria-hidden="true">
-      <symbol id="i-home" viewBox="0 0 24 24">
-        <path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.11.81-.25.81-.57v-2.2c-3.29.72-3.98-1.39-3.98-1.39-.54-1.37-1.32-1.73-1.32-1.73-1.07-.73.08-.72.08-.72 1.19.09 1.82 1.22 1.82 1.22 1.05 1.81 2.77 1.29 3.44.99.11-.77.41-1.29.75-1.59-2.62-.3-5.38-1.31-5.38-5.84 0-1.29.46-2.35 1.22-3.18-.12-.3-.53-1.51.12-3.14 0 0 .99-.32 3.25 1.21a11.2 11.2 0 0 1 5.92 0c2.25-1.53 3.24-1.21 3.24-1.21.65 1.63.24 2.84.12 3.14.76.83 1.22 1.89 1.22 3.18 0 4.54-2.76 5.54-5.39 5.83.43.37.8 1.09.8 2.2v3.24c0 .32.21.69.81.57A11.8 11.8 0 0 0 12 .5Z" />
       </symbol>
-      <symbol id="i-user" viewBox="0 0 24 24">
-        <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 9a8 8 0 0 1 16 0z" />
+      <symbol id="i-scholar" viewBox="0 0 24 24">
+        <path fill="#4285f4" d="M12 1 0 10l12 9Z" />
+        <path fill="#1967d2" d="m12 1 12 9-12 9Z" />
+        <circle fill="#a8c7fa" cx="12" cy="16" r="7" />
+        <path fill="#669df6" d="M5 16a7 7 0 0 1 14 0Z" />
       </symbol>
-      <symbol id="i-paper" viewBox="0 0 24 24">
-        <path d="M6 3h9l3 3v15H6zM14 3v4h4M8 11h8M8 15h8M8 19h5" />
-      </symbol>
-      <symbol id="i-award" viewBox="0 0 24 24">
-        <path d="M8 21 12 4l4 17-4-3zM7 9H4l3 3M17 9h3l-3 3" />
-      </symbol>
-      <symbol id="i-news" viewBox="0 0 24 24">
-        <path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" />
-      </symbol>
-      <symbol id="i-link" viewBox="0 0 24 24">
-        <path d="M10 7h-1a5 5 0 0 0 0 10h3M14 7h1a5 5 0 0 1 0 10h-3M9 12h6" />
-      </symbol>
-      <symbol id="i-service" viewBox="0 0 24 24">
-        <path d="M5 5h14v4H5zM5 15h14v4H5zM8 9v6M16 9v6" />
-      </symbol>
-      <symbol id="i-map" viewBox="0 0 24 24">
-        <path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" />
-      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3z M3 6l9 7 9-7" /></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0 M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0" /></symbol>
+      <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 13h6 M9 17h4" /></symbol>
+      <symbol id="i-cup" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0z M6 5H2q0 7 5 7 M18 5h4q0 7-5 7 M12 15v5 M8 21h8" /></symbol>
+      <symbol id="i-medal" viewBox="0 0 24 24"><path d="M8 11 3 2h6l4 7 M12 8l3-6h6l-5 9 M18 16a6 6 0 1 1-12 0 6 6 0 1 1 12 0" /></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3 M5 10l7-7 7 7" /></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5 M6 5h13v13" /></symbol>
     </svg>
-    <div class="page">
-      <header class="topnav">
-        <a href="#"><svg><use href="#i-home" /></svg>Home</a>
-        <a href="#biography"><svg><use href="#i-user" /></svg>Biography</a>
-        <a href="#publications"><svg><use href="#i-paper" /></svg>Publications</a>
-        <a href="#awards"><svg><use href="#i-award" /></svg>Awards</a>
-        <a href="#services"><svg><use href="#i-service" /></svg>Services</a>
-      </header>
-
-      <main>
-        <section class="profile">
-          <div class="profile-text">
-            <h1>Qinglun Zhang (张庆伦)</h1>
-            <p>University of Electronic Science and Technology of China</p>
-            <p>Chengdu, China</p>
-            <p>Email: <a href="mailto:makabakazql@163.com">makabakazql@163.com</a></p>
-            <p class="links">
-              <a href="https://github.com/zql-kk" target="_blank" rel="noreferrer"><svg><use href="#i-link" /></svg>GitHub</a>
-              <span>|</span>
-              <a href="https://scholar.google.com/citations?user=d_X9hrIAAAAJ&hl=en" target="_blank" rel="noreferrer"><svg><use href="#i-link" /></svg>Google Scholar</a>
-            </p>
-            <p class="motto">Caipe diem!</p>
+    <header>
+      <nav aria-label="Main">
+        <a class="logo" href="#home" aria-label="Qinglun Zhang, home">QZ<span>.</span></a>
+        <a href="#biography">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#services">Services</a>
+      </nav>
+    </header>
+    <main>
+      <section class="profile" aria-label="Profile">
+        <div class="intro">
+          <h1>Qinglun Zhang <span lang="zh">张庆伦</span></h1>
+          <p>University of Electronic Science and Technology of China</p>
+          <div class="contact">
+            <span><svg aria-hidden="true"><use href="#i-pin" /></svg>Chengdu, China</span>
+            <a href="mailto:makabakazql@163%2Ecom"><svg aria-hidden="true"><use href="#i-mail" /></svg>makabakazql@163 dot com</a>
           </div>
-          <img class="portrait" src="image" alt="Qinglun Zhang" />
-        </section>
-
+            <div class="links">
+              <a href="https://github.com/zql-kk" target="_blank" rel="noreferrer" title="Total stars across public repositories as of 26 Dec 2026">
+                <svg aria-hidden="true"><use href="#i-github" /></svg>GitHub
+                <span class="metric"><span class="star" aria-hidden="true">★</span><span id="stars">198</span> stars</span>
+              </a>
+              <a href="https://scholar.google.com/citations?user=d_X9hrIAAAAJ&amp;hl=en" target="_blank" rel="noreferrer" title="Total citations as of 26 Dec 2026">
+                <svg aria-hidden="true"><use href="#i-scholar" /></svg>Google Scholar
+                <span class="metric"><span id="citations">922</span> citations</span>
+              </a>
+            </div>
+        </div>
+        <figure>
+          <img class="portrait" src="image" alt="Qinglun Zhang holding a dog by a mountain lake" />
+          <figcaption>Carpe diem!</figcaption>
+        </figure>
+      </section>
+      <div class="overview">
         <section id="biography">
-          <h2><svg><use href="#i-user" /></svg>Biography</h2>
-          <p>
-            I am currently a Vision-Language-Action (VLA) Foundation Model Algorithm Researcher. 
-            I received my bachelor's and master's degrees in 2023 and 2026, respectively. 
-          </p>
-          <p>
-            My research interests lie in deep learning and embodied AI, 
-            with a particular focus on vision-language-action models and robotic manipulation. 
-          </p>
-          <p>
-            From May 2024 to March 2026, I worked as an Embodied AI Algorithm Intern at 
-            Megvii Technology and Dexmal, under the supervision of
+          <h2>Biography</h2>
+          <p>I study how robots can use vision and language to manipulate objects. My research focuses on deep learning for embodied AI, particularly <strong>vision-language-action (VLA) models</strong>, <strong>robotic manipulation</strong>, <strong>whole-body control (WBC)</strong>, and <strong>robot-use agents</strong>.</p>
+          <p>I received my bachelor’s degree in 2023 and my master’s in 2026. From May 2024 to March 2026, I interned at Megvii Technology and Dexmal, working on embodied AI algorithms under the supervision of
             <a href="http://www.liushuaicheng.org/" target="_blank" rel="noreferrer">Prof. Shuaicheng Liu</a> and
             <a href="https://liuzhen03.github.io/" target="_blank" rel="noreferrer">Dr. Zhen Liu</a>.
           </p>
         </section>
-
         <section id="news">
-          <h2><svg><use href="#i-news" /></svg>News</h2>
-          <ul class="news">
-            <li><strong>[05/2026]</strong> E3Flow was selected as Highlight at CVPR 2026.</li>
-            <li><strong>[03/2026]</strong> One paper accepted to CVPR 2026.</li>
-            <li><strong>[01/2025]</strong> FlowPolicy was selected as an Oral presentation at AAAI 2025.</li>
-            <li><strong>[12/2024]</strong> One paper accepted to AAAI 2025.</li>
-          </ul>
-        </section>
-
-        <section id="publications">
-          <h2><svg><use href="#i-paper" /></svg>Selected Publications</h2>
-          <ul class="publications">
-            <li class="publication-entry">
-              <a class="paper-thumb" href="https://github.com/zql-kk/E3Flow" target="_blank" rel="noreferrer">
-                <img src="https://raw.githubusercontent.com/zql-kk/E3Flow/main/image.png" alt="E3Flow pipeline overview" />
-              </a>
-              <div class="paper-info">
-                <p class="paper-title">
-                  Efficient Hybrid SE(3)-Equivariant Visuomotor Flow Policy via Spherical Harmonics for Robot
-                  Manipulation
-                </p>
-                <p><strong>Qinglun Zhang</strong>, Shen Cheng, Tian Dan, Haoqiang Fan, Guanghui Liu, Shuaicheng Liu</p>
-                <p>
-                  CVPR, 2026. <span class="highlight-red">Highlight</span>.
-                  [<a href="https://arxiv.org/abs/2603.23227" target="_blank" rel="noreferrer">PDF</a>]
-                  [<a href="https://github.com/zql-kk/E3Flow" target="_blank" rel="noreferrer">Code</a>]
-                </p>
-              </div>
-            </li>
-            <li class="publication-entry">
-              <a class="paper-thumb" href="https://github.com/zql-kk/FlowPolicy" target="_blank" rel="noreferrer">
-                <img src="https://raw.githubusercontent.com/zql-kk/FlowPolicy/main/pipeline.png" alt="FlowPolicy pipeline overview" />
-              </a>
-              <div class="paper-info">
-                <p class="paper-title">
-                  FlowPolicy: Enabling Fast and Robust 3D Flow-based Policy via Consistency Flow Matching for Robot
-                  Manipulation
-                </p>
-                <p><strong>Qinglun Zhang*</strong>, Zhen Liu*, Haoqiang Fan, Guanghui Liu, Bing Zeng, Shuaicheng Liu</p>
-                <p>
-                  AAAI, 2025. <span class="highlight-red">Oral Presentation</span>.
-                  [<a href="https://arxiv.org/abs/2412.04987" target="_blank" rel="noreferrer">PDF</a>]
-                  [<a href="https://github.com/zql-kk/FlowPolicy" target="_blank" rel="noreferrer">Code</a>]
-                </p>
-                <p class="author-note">* Equal contribution.</p>
-              </div>
-            </li>
-          </ul>
-        </section>
-
-        <section id="awards">
-          <h2><svg><use href="#i-award" /></svg>Awards</h2>
+          <h2>News</h2>
           <ul>
-            <li>Sliver Award, Physical AI Competition, Embodied AI Track. 2026.</li>
-            <li>Champion,  ManiSkill-ViTac Challenge, Track 1 & Track 3, CVPR & ICRA 2025.</li>
-            <li>1st Prize, RoboTwin Dual-Arm Collaboration Challenge, Simulation Round 1 & Real-World Track, CVPR 2025.</li>
-            <li>Champion,  2025届航空灵巧手菁英赛. 2025.</li>
+            <li><time datetime="2026-05">May 2026</time><span><a href="#e3flow">E3Flow</a> was selected as a <strong>CVPR 2026&nbsp;Highlight</strong>.</span></li>
+            <li><time datetime="2026-03">Mar 2026</time><span>CVPR 2026 accepted E3Flow.</span></li>
+            <li><time datetime="2025-01">Jan 2025</time><span><a href="#flowpolicy">FlowPolicy</a> was selected for an <strong>oral presentation at AAAI 2025</strong>.</span></li>
+            <li><time datetime="2024-12">Dec 2024</time><span>AAAI 2025 accepted FlowPolicy.</span></li>
           </ul>
         </section>
-
-        <section id="services">
-          <h2><svg><use href="#i-service" /></svg>Academic Services</h2>
-          <ul>
-            <li>Reviewer, IEEE Robotics and Automation Letters (RA-L). ACM Transactions on Intelligent Systems and Technology.</li>
-          </ul>
-        </section>
-
-        <section id="visitor-map">
-          <h2><svg><use href="#i-map" /></svg>Visitor Map</h2>
-          <div class="visitor-map">
-            <script
-              type="text/javascript"
-              id="clustrmaps"
-              src="https://cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=REPLACE_WITH_CLUSTRMAPS_CODE">
-            </script>
-            <noscript>
-              <a href="https://clustrmaps.com/" target="_blank" rel="noreferrer">View visitor map</a>
-            </noscript>
+      </div>
+      <section id="publications">
+        <h2>Selected Publications</h2>
+        <article id="e3flow">
+          <a class="thumbnail" href="https://arxiv.org/abs/2603.23227" target="_blank" rel="noreferrer">
+            <img src="assets/image.png" alt="E3Flow pipeline overview" />
+          </a>
+          <div>
+            <div class="venue"><span>CVPR 2026</span><span class="honor">Highlight</span></div>
+            <h3><a href="https://arxiv.org/abs/2603.23227" target="_blank" rel="noreferrer">Efficient Hybrid SE(3)-Equivariant Visuomotor Flow Policy via Spherical Harmonics for Robot Manipulation</a></h3>
+            <p><strong>Qinglun Zhang</strong>, Shen Cheng, Tian Dan, Haoqiang Fan, Guanghui Liu, Shuaicheng Liu</p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2603.23227" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-pdf" /></svg>PDF</a><a href="https://github.com/zql-kk/E3Flow" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-github" /></svg>Code <span class="repo">★ <span id="stars-E3Flow">6</span></span></a></div>
           </div>
+        </article>
+        <article id="flowpolicy">
+          <a class="thumbnail" href="https://arxiv.org/abs/2412.04987" target="_blank" rel="noreferrer">
+            <img src="assets/pipeline.png" alt="FlowPolicy pipeline overview" />
+          </a>
+          <div>
+            <div class="venue"><span>AAAI 2025</span><span class="honor">Oral Presentation</span></div>
+            <h3><a href="https://arxiv.org/abs/2412.04987" target="_blank" rel="noreferrer">FlowPolicy: Enabling Fast and Robust 3D Flow-based Policy via Consistency Flow Matching for Robot Manipulation</a></h3>
+            <p><strong>Qinglun Zhang*</strong>, Zhen Liu*, Haoqiang Fan, Guanghui Liu, Bing Zeng, Shuaicheng Liu <small>* Equal contribution.</small></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2412.04987" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-pdf" /></svg>PDF</a><a href="https://github.com/zql-kk/FlowPolicy" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-github" /></svg>Code <span class="repo">★ <span id="stars-FlowPolicy">192</span></span></a></div>
+          </div>
+        </article>
+        <article id="robochallenge">
+          <a class="thumbnail" href="https://arxiv.org/abs/2510.17950" target="_blank" rel="noreferrer">
+            <img src="assets/apicall.png" alt="RoboChallenge online robot control interface" />
+          </a>
+          <div>
+            <div class="venue"><span>arXiv 2025</span></div>
+            <h3><a href="https://arxiv.org/abs/2510.17950" target="_blank" rel="noreferrer">RoboChallenge: Large-scale Real-robot Evaluation of Embodied Policies</a></h3>
+            <p>Contributor: <strong>Qinglun Zhang</strong></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2510.17950" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-pdf" /></svg>PDF</a><a href="https://arxiv.org/abs/2510.17950" target="_blank" rel="noreferrer">arXiv:2510.17950 <svg aria-hidden="true"><use href="#i-arrow" /></svg></a></div>
+          </div>
+        </article>
+      </section>
+      <section id="awards">
+        <h2>Awards</h2>
+        <ul>
+          <li><strong><svg aria-hidden="true"><use href="#i-medal" /></svg>Silver Award</strong><span>Physical AI Competition, Embodied AI Track</span><time>2026</time></li>
+          <li><strong><svg aria-hidden="true"><use href="#i-cup" /></svg>Champion</strong><span>ManiSkill-ViTac Challenge, Tracks 1 &amp; 3, CVPR &amp; ICRA</span><time>2025</time></li>
+          <li><strong><svg aria-hidden="true"><use href="#i-cup" /></svg>1st Prize</strong><span>RoboTwin Dual-Arm Collaboration Challenge, Simulation Round 1 &amp; Real-World Track, CVPR</span><time>2025</time></li>
+          <li><strong><svg aria-hidden="true"><use href="#i-cup" /></svg>Champion</strong><span>2025届航空灵巧手菁英赛</span><time>2025</time></li>
+        </ul>
+      </section>
+        <section id="services">
+          <h2>Academic Services</h2>
+          <h3>Journals</h3>
+          <ul>
+            <li>Reviewer, IEEE Robotics and Automation Letters (RA-L).</li>
+            <li>Reviewer, ACM Transactions on Intelligent Systems and Technology (TIST).</li>
+          </ul>
+          <h3>Conferences</h3>
+          <ul>
+            <li>Reviewer, IEEE International Conference on Robotics and Automation (ICRA 2027).</li>
+          </ul>
         </section>
-      </main>
-    </div>
+
+    </main>
+    <footer>
+      <span>© 2026 Qinglun Zhang</span>
+      <time datetime="2026-12-26">Last updated Dec 26, 2026</time>
+      <a href="#home">Back to top <svg aria-hidden="true"><use href="#i-up" /></svg></a>
+    </footer>
   </body>
 </html>

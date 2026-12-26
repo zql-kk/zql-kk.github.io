@@ -1,0 +1,25 @@
+name: Refresh Scholar citations
+on:
+  schedule:
+    - cron: "23 */12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 .github/refresh.py
+      - name: Save the latest verified count
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add citations.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Google Scholar citation count"
+            git push origin HEAD:main
+          fi
